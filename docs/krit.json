@@ -1,6 +1,6 @@
 {
   "schema": "nj-krit-feed-v1",
-  "generatedAt": "2026-11-30T14:05:56.806319+00:00",
+  "generatedAt": "2026-12-01T02:52:45.088872+00:00",
   "agency": "국방기술진흥연구소",
   "successfulBoards": 3,
   "boardCounts": {
@@ -30,7 +30,7 @@
       "urlStatus": "unverified"
     },
     {
-      "title": "방산수출 활성화를 위한 국내 방산업체 대상 설명회 안내",
+      "title": "방산수출 활성화를 위한 국내 방산업체 대상 설명회 안내(수정)",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
       "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6592&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",

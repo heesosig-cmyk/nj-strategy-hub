@@ -1,10 +1,13 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-01T09:16:01.229132+00:00",
+  "generatedAt": "2026-12-01T14:52:14.012289+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 4,
-  "warnings": [],
+  "successfulSources": 2,
+  "warnings": [
+    "과학기술정보통신부: TimeoutError: The read operation timed out",
+    "과학기술정보통신부: TimeoutError: The read operation timed out"
+  ],
   "items": [
     {
       "title": "연구보안 전담기관 지정계획 재공고",

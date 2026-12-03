@@ -1,17 +1,14 @@
 {
   "schema": "nj-krit-feed-v1",
-  "generatedAt": "2026-12-02T15:01:02.812638+00:00",
+  "generatedAt": "2026-12-03T03:18:30.305218+00:00",
   "agency": "국방기술진흥연구소",
-  "successfulBoards": 1,
+  "successfulBoards": 3,
   "boardCounts": {
-    "notice": 0,
-    "regulatory": 0,
+    "notice": 34,
+    "regulatory": 30,
     "press": 30
   },
-  "warnings": [
-    "notice page 1: TimeoutError: The read operation timed out",
-    "regulatory page 1: TimeoutError: The read operation timed out"
-  ],
+  "warnings": [],
   "items": [
     {
       "title": "제4회 K방산 미래 혁신 포럼",

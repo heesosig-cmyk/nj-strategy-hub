@@ -1,15 +1,53 @@
 {
   "schema": "nj-krit-feed-v1",
-  "generatedAt": "2026-12-03T03:18:30.305218+00:00",
+  "generatedAt": "2026-12-03T09:23:10.061510+00:00",
   "agency": "국방기술진흥연구소",
   "successfulBoards": 3,
   "boardCounts": {
-    "notice": 34,
+    "notice": 35,
     "regulatory": 30,
     "press": 30
   },
   "warnings": [],
   "items": [
+    {
+      "title": "나토 엔진(NATO ENGINE) 시범사업 안내",
+      "agency": "국방기술진흥연구소",
+      "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6598&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "publishedAt": "2026-12-03",
+      "summary": "",
+      "type": "사업공고·공지",
+      "domains": [
+        "국방·방산"
+      ],
+      "keywords": [
+        "공지사항"
+      ],
+      "board": "notice",
+      "sourceId": "6598",
+      "hasAttachment": true,
+      "urlStatus": "unverified"
+    },
+    {
+      "title": "2026 국방반도체 발전포럼 행사 안내",
+      "agency": "국방기술진흥연구소",
+      "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6597&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "publishedAt": "2026-12-03",
+      "summary": "",
+      "type": "사업공고·공지",
+      "domains": [
+        "국방·방산"
+      ],
+      "keywords": [
+        "공지사항"
+      ],
+      "board": "notice",
+      "sourceId": "6597",
+      "hasAttachment": true,
+      "urlStatus": "unverified"
+    },
     {
       "title": "제4회 K방산 미래 혁신 포럼",
       "agency": "국방기술진흥연구소",
@@ -166,7 +204,7 @@
       "title": "’26-5차 방산 중소기업 컨설팅 지원사업 지원대상기업 모집 공고문",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6570&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6570&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
       "publishedAt": "2026-11-02",
       "summary": "",
       "type": "사업공고·공지",
@@ -185,7 +223,7 @@
       "title": "[추가 재공고]  26-2차 무기체계 부품국산화개발 지원사업 연구개발기관 모집(3차)",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6568&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6568&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
       "publishedAt": "2026-10-30",
       "summary": "",
       "type": "사업공고·공지",
@@ -394,7 +432,7 @@
       "title": "[전북·전주 방산혁신클러스터] 사업 수행기관 모집 통합(재공고)",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6545&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6545&page=3&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
       "publishedAt": "2026-10-20",
       "summary": "",
       "type": "사업공고·공지",
@@ -413,7 +451,7 @@
       "title": "[서울 신문] 제2회 국가대표 우주·방산 전략대회 홍보 공고문",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6547&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6547&page=3&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
       "publishedAt": "2026-10-20",
       "summary": "",
       "type": "사업공고·공지",

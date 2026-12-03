@@ -1,12 +1,10 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-03T03:18:59.820382+00:00",
+  "generatedAt": "2026-12-03T09:23:20.842701+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 3,
-  "warnings": [
-    "과학기술정보통신부: TimeoutError: The read operation timed out"
-  ],
+  "successfulSources": 4,
+  "warnings": [],
   "items": [
     {
       "title": "연구보안 전담기관 지정계획 재공고",
@@ -877,6 +875,44 @@
       ]
     },
     {
+      "title": "나토 엔진(NATO ENGINE) 시범사업 안내",
+      "agency": "국방기술진흥연구소",
+      "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6598&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "publishedAt": "2026-12-03",
+      "summary": "",
+      "type": "사업공고·공지",
+      "domains": [
+        "국방·방산"
+      ],
+      "keywords": [
+        "공지사항"
+      ],
+      "board": "notice",
+      "sourceId": "6598",
+      "hasAttachment": true,
+      "urlStatus": "unverified"
+    },
+    {
+      "title": "2026 국방반도체 발전포럼 행사 안내",
+      "agency": "국방기술진흥연구소",
+      "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6597&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000",
+      "publishedAt": "2026-12-03",
+      "summary": "",
+      "type": "사업공고·공지",
+      "domains": [
+        "국방·방산"
+      ],
+      "keywords": [
+        "공지사항"
+      ],
+      "board": "notice",
+      "sourceId": "6597",
+      "hasAttachment": true,
+      "urlStatus": "unverified"
+    },
+    {
       "title": "제4회 K방산 미래 혁신 포럼",
       "agency": "국방기술진흥연구소",
       "url": "https://www.krit.re.kr/krit/bbs/notice_list.do",
@@ -1045,7 +1081,7 @@
       "sourceId": "6570",
       "hasAttachment": true,
       "urlStatus": "unverified",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6570&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6570&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
     },
     {
       "title": "[추가 재공고]  26-2차 무기체계 부품국산화개발 지원사업 연구개발기관 모집(3차)",
@@ -1064,7 +1100,7 @@
       "sourceId": "6568",
       "hasAttachment": true,
       "urlStatus": "unverified",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6568&page=1&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6568&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
     },
     {
       "title": "[전북·전주 방산혁신클러스터] (장비)사업 수행 기관 모집 (재공고)",
@@ -1273,7 +1309,7 @@
       "sourceId": "6545",
       "hasAttachment": true,
       "urlStatus": "unverified",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6545&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6545&page=3&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
     },
     {
       "title": "[서울 신문] 제2회 국가대표 우주·방산 전략대회 홍보 공고문",
@@ -1292,7 +1328,7 @@
       "sourceId": "6547",
       "hasAttachment": true,
       "urlStatus": "unverified",
-      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6547&page=2&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
+      "originalDetailUrl": "https://www.krit.re.kr/krit/bbs/notice_view.do?bbsId=notice&article_category=&nttId=6547&page=3&searchCnd=&searchWrd=&startd=&endd=&csrf=&menu_no=05010000"
     },
     {
       "title": "[공군 군수사령부] ‘26년 후반기 부품 견본 전시회 운영계획 및 개발신청 접수 안내",

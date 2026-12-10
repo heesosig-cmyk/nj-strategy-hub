@@ -1,11 +1,28 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-09T14:33:10.140080+00:00",
+  "generatedAt": "2026-12-10T02:35:36.991151+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
   "successfulSources": 4,
   "warnings": [],
   "items": [
+    {
+      "title": "2026년도 과학기술전문사관 후보생 합격자 공고",
+      "agency": "과학기술정보통신부",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186921",
+      "publishedAt": "2026.12.09",
+      "summary": "과학기술정보통신부 공고 제2026-1148호&amp;nbsp;2026년도 과학기술전문사관 후보생 최종 합격자 발표2026년도 과학기술전문사관 후보생 최종 합격자를 다음과 같이 공고합니다.&amp;nbsp;2026년&amp;nbsp;12월 10일과학기술정보통신부장관",
+      "type": "사업공고",
+      "domains": [
+        "연구개발",
+        "AI·첨단기술"
+      ],
+      "keywords": [
+        "사업공고",
+        "연구개발",
+        "기술사업화"
+      ]
+    },
     {
       "title": "2027년도「국산양자컴퓨터 그랜드 제조 챌린지」사업 신규과제 공모",
       "agency": "과학기술정보통신부",

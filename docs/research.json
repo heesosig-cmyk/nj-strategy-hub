@@ -1,11 +1,28 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-10T14:41:14.704327+00:00",
+  "generatedAt": "2026-12-11T02:28:48.218069+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
   "successfulSources": 4,
   "warnings": [],
   "items": [
+    {
+      "title": "2027년 「ICT 학점연계 프로젝트 인턴십」 사업 공고",
+      "agency": "과학기술정보통신부",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186920",
+      "publishedAt": "2026.12.09",
+      "summary": "과학기술정보통신부와 정보통신기획평가원에서는&amp;nbsp;2027년도「ICT&amp;nbsp;학점연계&amp;nbsp;프로젝트 인턴십」국내 및 글로벌 과정&amp;nbsp;운영 계획을 다음과 같이 공고하오니,&amp;nbsp;&amp;nbsp;동 사업에&amp;nbsp;참여를 희망하는&amp;nbsp;기관 및 대학은 관련 규정 및 절차에 따라 신청하여 주시기 바랍니다.2026년&amp;nbsp;12월&amp;nbsp;11일&amp;nbsp;&amp;lt;주무부처&amp;gt;&amp;nbsp;부총리 겸&amp;nbsp;과학기술정보통신부 장관&amp;lt;전문기관&amp;gt;&amp;nbsp;정보통신기획평가원 원장",
+      "type": "사업공고",
+      "domains": [
+        "연구개발",
+        "AI·첨단기술"
+      ],
+      "keywords": [
+        "사업공고",
+        "연구개발",
+        "기술사업화"
+      ]
+    },
     {
       "title": "2026년도 과학기술전문사관 후보생 합격자 공고",
       "agency": "과학기술정보통신부",

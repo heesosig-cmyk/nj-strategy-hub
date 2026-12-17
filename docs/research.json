@@ -1,15 +1,10 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-16T21:27:20.206311+00:00",
+  "generatedAt": "2026-12-17T06:40:29.828214+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 0,
-  "warnings": [
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>"
-  ],
+  "successfulSources": 4,
+  "warnings": [],
   "items": [
     {
       "title": "2026년도 국가과학자지원사업 선정결과 공고",

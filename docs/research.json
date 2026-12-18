@@ -1,11 +1,28 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-17T13:50:57.529974+00:00",
+  "generatedAt": "2026-12-18T05:57:14.174637+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
   "successfulSources": 4,
   "warnings": [],
   "items": [
+    {
+      "title": "2026년도 미래개척융합과학기술개발사업(한계돌파 R&amp;D) 신규과제 선정결과 공고",
+      "agency": "과학기술정보통신부",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186925",
+      "publishedAt": "2026.12.17",
+      "summary": "과학기술정보통신부 공고 제2026 – 1169호&amp;nbsp;2026년도 미래개척융합과학기술개발사업(한계돌파 R&amp;amp;D) 신규과제 선정결과 공고2026년&amp;nbsp;「미래개척융합과학기술개발사업(한계돌파 R&amp;amp;D)」의 신규과제 선정결과(안)을 다음과 같이 공고합니다.&amp;nbsp;2026년 12월 18일&amp;nbsp;&amp;lt;주무부처&amp;gt; 부총리 겸 과학기술정보통신부 장관 배 경 훈&amp;lt;전문기관&amp;gt; 한국연구재단 이사장 홍 원 화",
+      "type": "사업공고",
+      "domains": [
+        "연구개발",
+        "AI·첨단기술"
+      ],
+      "keywords": [
+        "사업공고",
+        "연구개발",
+        "기술사업화"
+      ]
+    },
     {
       "title": "2026년도 국가과학자지원사업 선정결과 공고",
       "agency": "과학기술정보통신부",

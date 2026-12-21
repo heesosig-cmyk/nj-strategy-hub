@@ -1,6 +1,6 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-21T06:23:37.207532+00:00",
+  "generatedAt": "2026-12-21T16:17:53.607617+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
   "successfulSources": 4,
@@ -12,6 +12,23 @@
       "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186927",
       "publishedAt": "2026.12.21",
       "summary": "과학기술정보통신부 공고 제2026-1174호&amp;nbsp;2027년도 제1차 국가전략기술 확인 신청 공고&amp;nbsp;「국가전략기술 육성에 관한 특별법」제9조,&amp;nbsp;같은 법 시행령 제8조 및&amp;nbsp;관련 고시(국가전략기술 지정 등에 관한 고시,&amp;nbsp;과기정통부 고시 제2026-57호)에 따라&amp;nbsp;‘2027년도 제1차 국가전략기술 확인 신청’을 다음과 같이 공고합니다.&amp;nbsp;2026년&amp;nbsp;12월&amp;nbsp;21일부총리 겸 과학기술정보통신부장관한국과학기술기획평가원장",
+      "type": "사업공고",
+      "domains": [
+        "연구개발",
+        "AI·첨단기술"
+      ],
+      "keywords": [
+        "사업공고",
+        "연구개발",
+        "기술사업화"
+      ]
+    },
+    {
+      "title": "2027년도 과학기술정보통신부 기초연구사업(집단연) 신규과제 공모",
+      "agency": "과학기술정보통신부",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186930",
+      "publishedAt": "2026.12.21",
+      "summary": "과학기술정보통신부 공고 제2026-1180호&amp;nbsp;&amp;nbsp;&amp;nbsp;2027년도 과학기술정보통신부 기초연구사업(집단연구)&amp;nbsp;신규과제 공모&amp;nbsp;2027년도 과학기술정보통신부 기초연구사업(집단연구)&amp;nbsp;신규과제선정지원 계획을 다음과 같이 공고합니다.&amp;nbsp;2026년&amp;nbsp;12월&amp;nbsp;21일&amp;nbsp;&amp;nbsp;&amp;lt;주무부처&amp;gt;과학기술정보통신부 장관배경훈&amp;lt;전문기관&amp;gt;한국연구재단 이사장홍원화",
       "type": "사업공고",
       "domains": [
         "연구개발",

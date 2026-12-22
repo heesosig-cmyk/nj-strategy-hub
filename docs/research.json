@@ -1,15 +1,10 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-22T07:06:50.454956+00:00",
+  "generatedAt": "2026-12-22T19:40:10.304204+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 0,
-  "warnings": [
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>"
-  ],
+  "successfulSources": 4,
+  "warnings": [],
   "items": [
     {
       "title": "2027년도 제1차 국가전략기술 확인 신청 공고",
@@ -29,7 +24,7 @@
       ]
     },
     {
-      "title": "2027년도 과학기술정보통신부 기초연구사업(집단연) 신규과제 공모",
+      "title": "2027년도 과학기술정보통신부 기초연구사업(집단연구) 신규과제 공모",
       "agency": "과학기술정보통신부",
       "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186930",
       "publishedAt": "2026.12.21",

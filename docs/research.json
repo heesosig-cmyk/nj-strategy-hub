@@ -1,15 +1,10 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-26T06:44:57.648153+00:00",
+  "generatedAt": "2026-12-26T13:49:02.772279+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 0,
-  "warnings": [
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>",
-    "과학기술정보통신부: URLError: <urlopen error timed out>"
-  ],
+  "successfulSources": 4,
+  "warnings": [],
   "items": [
     {
       "title": "2027년도「AI컴퓨팅자원」 운영기관 모집 공고",

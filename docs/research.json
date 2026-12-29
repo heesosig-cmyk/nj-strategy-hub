@@ -1,11 +1,28 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-28T23:01:25.650577+00:00",
+  "generatedAt": "2026-12-29T07:42:56.412496+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
   "successfulSources": 4,
   "warnings": [],
   "items": [
+    {
+      "title": "2027년 이공계 연구생활장려금 지원 사업 신규과제 공고",
+      "agency": "과학기술정보통신부",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=100&nttSeqNo=3186938",
+      "publishedAt": "2026.12.29",
+      "summary": "과학기술정보통신부 공고 제2026-1198호&amp;nbsp;2027년 이공계 연구생활장려금 지원 사업 신규과제 공고과학기술정보통신부가 추진하는 ｢이공계 연구생활장려금 지원 사업｣의 신규과제를 아래와 같이 공모하오니 대학의 많은 참여를 바랍니다.&amp;nbsp;2026년 12월 29일&amp;lt;주무부처&amp;gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; 과학기술정보통신부&amp;nbsp; &amp;nbsp;장&amp;nbsp; 관&amp;nbsp; 배경훈&amp;lt;전문기관&amp;gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; 한국연구재단&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;이사장&amp;nbsp; 홍원화",
+      "type": "사업공고",
+      "domains": [
+        "연구개발",
+        "AI·첨단기술"
+      ],
+      "keywords": [
+        "사업공고",
+        "연구개발",
+        "기술사업화"
+      ]
+    },
     {
       "title": "2027년도 『공공기술기반 시장연계 창업탐색 지원사업』 시행 공고",
       "agency": "과학기술정보통신부",

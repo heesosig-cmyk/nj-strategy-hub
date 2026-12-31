@@ -1,10 +1,15 @@
 {
   "schema": "nj-research-feed-v1",
-  "generatedAt": "2026-12-30T19:56:23.025437+00:00",
+  "generatedAt": "2026-12-31T07:27:18.239128+00:00",
   "source": "Configured public RSS/Atom feeds",
   "configuredSources": 4,
-  "successfulSources": 4,
-  "warnings": [],
+  "successfulSources": 0,
+  "warnings": [
+    "과학기술정보통신부: URLError: <urlopen error timed out>",
+    "과학기술정보통신부: URLError: <urlopen error timed out>",
+    "과학기술정보통신부: URLError: <urlopen error timed out>",
+    "과학기술정보통신부: URLError: <urlopen error timed out>"
+  ],
   "items": [
     {
       "title": "2027년 중소기업 클라우드 서비스 보급·확산 지원사업 공급기업(컨설팅 포함) 모집 공고",
